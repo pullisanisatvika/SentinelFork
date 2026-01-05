@@ -96,44 +96,6 @@ Dashboard / APIs / Audit Logs
 ---
 
 ## 📂 Repository Structure
----
-
-## 🧱 Tech Stack
-
-### Backend & Platform
-- **Java 21 + Spring Boot 3**
-- Spring Security (JWT, RBAC)
-- Spring Data JPA + Flyway
-- OpenAPI / Swagger
-
-### Streaming & Messaging
-- **Redpanda (Kafka-compatible)**
-
-### Data & Storage
-- **PostgreSQL** (operational data)
-- **MinIO / S3** (raw data, features, model artifacts)
-
-### Machine Learning
-- **FastAPI** (model inference service)
-- scikit-learn, XGBoost
-- SHAP (explainability)
-- MLflow (experiments & model registry)
-
-### Data Quality & Orchestration
-- **Great Expectations**
-- Apache Airflow
-
-### Observability
-- OpenTelemetry
-- Prometheus + Grafana
-
-### Deployment
-- Docker & Docker Compose
-- Designed for AWS ECS / Kubernetes
-
----
-
-## 📂 Repository Structure
 sentinelfork/
 ├── services/
 │   ├── platform-api/        # Spring Boot (auth, dashboards, APIs)
